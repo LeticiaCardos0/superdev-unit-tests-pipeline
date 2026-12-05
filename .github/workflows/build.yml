@@ -1,8 +1,12 @@
 name: Build Java
+#Quando o wokrflow roda
+on:
+  push: # a cada push, em qualquer branch
+  workflow_dispatch: # e também pelo
 
 jobs:
   build-aplicacao:
     runs-on: ubuntu-latest
     steps:
       - name: Clonar o projeto
-        uses: actions/checkout@z7
+        uses: actions/checkout@v7
