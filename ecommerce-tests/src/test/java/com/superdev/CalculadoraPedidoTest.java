@@ -25,7 +25,7 @@ public class CalculadoraPedidoTest {
     @Test
     void deveCalcularSubtotalQuandoPrecoDozeCinquentaQuantidadeTres() {
         CalculadoraPedido calculadora = new CalculadoraPedido();
-        double subtotal = calculadora.calcularSubtotal(12,50, 3);
+        double subtotal = calculadora.calcularSubtotal(12.50, 3);
         assertEquals(37.50, subtotal, 0.001);
     }
 

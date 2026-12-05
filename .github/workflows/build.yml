@@ -14,10 +14,10 @@ jobs:
         uses: actions/setup-java@v6
         with:
           distribution: 'temurin'
-          java-version: '26'
+          java-version: '27'
       - name: Compilar projeto
         working-directory: ./ecommerce-tests
-        run: mnv -B compile
+        run: mvn -B compile
   testes-aplicacao:
       runs-on: ubuntu-22.04
       steps:
@@ -27,8 +27,8 @@ jobs:
           uses: actions/setup-java@v6
           with:
             distribution: temurin
-            java-version: 26
+            java-version: 27
         - name: Executa os testes
           working-directory: ./ecommerce-tests
-          run: mvm -B test
+          run: mvn -B test
 
